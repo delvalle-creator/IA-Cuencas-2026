@@ -1,5 +1,7 @@
 # Inteligencia Artificial aplicada al Manejo de Cuencas Hidrográficas e Hidrológicas
 
+> **English summary.** Postgraduate course materials (in Spanish) on applying artificial intelligence to watershed analysis, remote sensing and hydrological modelling. The case study is the Napostá Grande stream basin and the 7 March 2025 flood in Bahía Blanca, Argentina. Practicals cover DEM quality control, land-cover validation, Sentinel-2 super-resolution, flood detection with Sentinel-1/2, and flood simulation (HEC-RAS 2D, HAND). Comments in English are welcome in [Discussions](https://github.com/delvalle-creator/IA-Cuencas-2026/discussions).
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21199671.svg)](https://doi.org/10.5281/zenodo.21199671)
 
 **Curso de Posgrado** · Departamento de Geografía y Turismo, Universidad Nacional del Sur (UNS)
@@ -69,6 +71,19 @@ Ver [CITATION.cff](CITATION.cff). Formato sugerido:
 
 > del Valle, H. F. (2026). *Inteligencia Artificial aplicada al Manejo de Cuencas Hidrográficas e Hidrológicas — Materiales del curso de posgrado* (v2026.1). Universidad Nacional del Sur / CeReGeo-UADER / LEMIV-UNPSJB.
 
-## Contacto
+## Comentarios y sugerencias
 
-Héctor Francisco del Valle — hfdelvalle@gmail.com
+¿Usó este material en un curso o en otra cuenca? Me interesa conocer su experiencia.
+
+- **Preguntas, opiniones y experiencias de uso:** [Discussions](https://github.com/delvalle-creator/IA-Cuencas-2026/discussions)
+- **Errores en scripts, guías o enlaces:** [abrir un Issue](https://github.com/delvalle-creator/IA-Cuencas-2026/issues/new)
+
+Me ayudan en especial las respuestas a estas preguntas:
+
+1. ¿Qué práctico realizó y dónde tuvo dificultades?
+2. ¿Los prompts de IA generaron scripts que funcionaron? ¿Con qué asistente?
+3. ¿Aplicó el flujo de trabajo en otra cuenca? ¿Qué tuvo que cambiar?
+
+Si informa un error, indique el práctico, el script, su sistema operativo y el mensaje que apareció.
+
+**Docente:** Héctor Francisco del Valle · ORCID [0000-0002-3329-1057](https://orcid.org/0000-0002-3329-1057)
